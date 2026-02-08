@@ -162,6 +162,7 @@ For detailed configuration options including per-agent settings, category custom
 ## Next Steps
 
 - [Understanding the Orchestration System](./understanding-orchestration-system.md) - Deep dive into Prometheus → Orchestrator → Junior workflow
+- [Integration Architecture](../integration-architecture.md) - How oh-my-opencode integrates with OpenCode through plugins, hooks, and tools
 - [Ultrawork Manifesto](../ultrawork-manifesto.md) - Philosophy and principles behind Oh My OpenCode
 - [Installation Guide](./installation.md) - Detailed installation instructions
 - [Configuration Guide](../configurations.md) - Customize agents, models, and behaviors
