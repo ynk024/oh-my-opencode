@@ -1,5 +1,7 @@
 # Oh-My-OpenCode Features
 
+> **Want to understand the technical integration?** See the [Integration Architecture Guide](./integration-architecture.md) for details on how these features are implemented through OpenCode's plugin system.
+
 ---
 
 ## Agents: Your AI Team

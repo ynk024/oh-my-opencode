@@ -122,6 +122,7 @@ Yes, technically possible. But I cannot recommend using it.
   - [Uninstallation](#uninstallation)
   - [Features](#features)
   - [Configuration](#configuration)
+  - [Integration Architecture](#integration-architecture)
   - [Author's Note](#authors-note)
   - [Warnings](#warnings)
   - [Loved by professionals at](#loved-by-professionals-at)
@@ -326,6 +327,16 @@ See the full [Configuration Documentation](docs/configurations.md) for detailed 
 - **LSP**: Full LSP support with refactoring tools
 - **Experimental**: Aggressive truncation, auto-resume, and more
 
+## Integration Architecture
+
+**Want to understand how this integrates with OpenCode?** See the [Integration Architecture Guide](docs/integration-architecture.md).
+
+This document explains:
+- How oh-my-opencode extends OpenCode through the plugin API
+- The lifecycle hooks system (40+ hooks)
+- Tool registration and agent orchestration
+- Configuration loading and merging
+- Multi-layer architecture and integration points
 
 ## Author's Note
 
